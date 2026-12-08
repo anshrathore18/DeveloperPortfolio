@@ -1,0 +1,24 @@
+========================================
+       SYSTEM INFORMATION REPORT
+========================================
+Name: Ansh Rathore
+Roll Number: 2601730404
+Date: Tue Dec  8 22:49:22 UTC 2026
+
+========== CPU INFORMATION ==========
+CPU Model: AMD Ryzen 7 7445HS w/ Radeon 740M Graphics
+Number of Cores: 12
+
+========== MEMORY INFORMATION ==========
+Total Memory: 7.4Gi
+Used Memory: 564Mi
+
+========== TOP 3 CPU PROCESSES ==========
+    PID COMMAND         %CPU
+     90 systemd-udevd    0.2
+    368 Relay(370)       0.2
+    891 (udev-worker)    0.2
+
+========================================
+Report generated successfully.
+========================================
