@@ -1,0 +1,6 @@
+==================================
+       AUTOMATIC BACKUP
+==================================
+Backup created successfully!
+Backup location: /home/anshrathore18/Backups/DeveloperPortfolio_2026-12-08_22-53-07.tar.gz
+==================================
