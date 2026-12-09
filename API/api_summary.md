@@ -45,3 +45,19 @@ python3 API/fetch_api.py
 This project demonstrates how Python can communicate
 with external APIs, retrieve information, and store
 the collected data in JSON format.
+
+## 7. Post Analysis
+
+The project includes an additional Python script:
+API/analyze_posts.py
+
+It performs the following tasks:
+- Reads the sample posts from sample_posts.json.
+- Counts the total number of posts.
+- Groups posts by user ID.
+- Displays the titles of all posts.
+- Handles missing files and invalid JSON data.
+
+Execution command:
+
+python3 API/analyze_posts.py
