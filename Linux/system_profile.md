@@ -3,9 +3,9 @@
 
 ## 1. Hardware and Software Specifications
 
-| Linux Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
 | Component | Specification |
 |---|---|
+| Linux Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
 | CPU Model | AMD Ryzen 7 7445HS with Radeon 740M Graphics |
 | CPU Cores | 6 |
 | Logical Processors | 12 |
@@ -17,6 +17,7 @@
 | Operating System | Ubuntu 26.04.1 LTS |
 | Architecture | x86_64 (64-bit) |
 | Virtualization | WSL (Microsoft Hypervisor) |
+
 *Note: RAM usage and available memory are dynamic values and may change depending on running processes.*
 
 ## 2. Binary Number Representation
