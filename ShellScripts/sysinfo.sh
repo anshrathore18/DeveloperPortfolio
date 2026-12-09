@@ -19,10 +19,12 @@ echo ""
 echo "========== CPU INFORMATION =========="
 
 CPU_MODEL=$(lscpu | awk -F: '/Model name/ {print $2; exit}' | xargs)
-CPU_CORES=$(nproc)
+CPU_CORES=$(lscpu | awk -F: '/^Core\(s\) per socket:/ {gsub(/^[ \t]+/, "", $2); cores=$2} /^Socket\(s\):/ {gsub(/^[ \t]+/, "", $2); sockets=$2} END {print cores * sockets}')
+LOGICAL_PROCESSORS=$(nproc)
 
 echo "CPU Model: $CPU_MODEL"
-echo "Number of Cores: $CPU_CORES"
+echo "Physical CPU Cores: $CPU_CORES"
+echo "Logical Processors: $LOGICAL_PROCESSORS"
 
 echo ""
 echo "========== MEMORY INFORMATION =========="
