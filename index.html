@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ansh Rathore | Developer Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: #111827;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin: 10px 0;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero h3 {
+            color: #94a3b8;
+            font-size: 23px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin-top: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 25px;
+            margin-right: 10px;
+        }
+
+        .btn:hover {
+            background: #0369a1;
+        }
+
+        h2 {
+            color: #38bdf8;
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: #172033;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #263449;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skills span {
+            background: #172033;
+            padding: 12px 22px;
+            border-radius: 6px;
+            border: 1px solid #263449;
+        }
+
+        a {
+            color: #38bdf8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111827;
+            color: #94a3b8;
+        }
+
+        @media(max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 13px;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Ansh.dev</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h3>Hello, I'm</h3>
+
+    <h1>Ansh <span>Rathore</span></h1>
+
+    <h3>AI & Machine Learning Student</h3>
+
+    <p>
+        I am a Computer Science student passionate about
+        programming, Artificial Intelligence, Machine Learning
+        and technology. I enjoy learning new skills and building
+        practical projects.
+    </p>
+
+    <div>
+        <a href="#projects" class="btn">Explore Projects</a>
+        <a href="Portfolio/resume.pdf" class="btn" target="_blank">My Resume</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="card">
+        <p>
+            I am pursuing B.Tech in Computer Science and Engineering
+            with a specialization in Artificial Intelligence and
+            Machine Learning at K.R. Mangalam University.
+
+            I am developing my technical skills through hands-on
+            projects and continuous learning.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+        <span>Python</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Bash</span>
+        <span>Linux</span>
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>API Integration</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="card">
+        <h3>Developer Ecosystem Portfolio</h3>
+        <p>
+            A project demonstrating Linux commands, shell scripting,
+            GitHub API integration and portfolio development.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>System Information Script</h3>
+        <p>
+            A Bash script that collects and displays important
+            system information using Linux commands.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Automated Backup Script</h3>
+        <p>
+            A shell script designed to automate file backup operations.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <div class="card">
+        <p>
+            GitHub:
+            <a href="https://github.com/anshrathore18" target="_blank">
+                github.com/anshrathore18
+            </a>
+        </p>
+
+        <p>LinkedIn: https://www.linkedin.com/in/ansh-rathore-2ba187431/</p>
+        <p>Email: thakuranshrathore18@gmail.com</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Ansh Rathore | Developer Portfolio</p>
+</footer>
+
+</body>
+</html>
